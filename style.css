@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(#f4e5f0);
+}
+
+h1 {
+  background: linear-gradient(#e85c90, #fcc9ba);
+  color: black;
+  height: 5rem;
+  line-height: 5rem;
+  text-align: center;
+}
+
+.choice {
+  height: 140px;
+  width: 140px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+.choice:hover {
+  cursor: pointer;
+  background-color: hotpink;
+}
+
+img {
+  height: 120px;
+  width: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* important for mobile */
+  gap: 2rem;
+  margin: 3rem auto;
+  max-width: 90%;
+}
+
+.score-border {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+#user-score,
+#comp-score {
+  font-size: 3rem;
+}
+
+.msg-container {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+#msg {
+  background-color: aqua;
+  font-size: 1.5rem;
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 1rem;
+  max-width: 90%;
+  word-wrap: break-word;
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .choice {
+    height: 120px;
+    width: 120px;
+  }
+
+  img {
+    height: 100px;
+    width: 100px;
+  }
+
+  #user-score,
+  #comp-score {
+    font-size: 2.5rem;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.4rem;
+    height: 4rem;
+    line-height: 4rem;
+  }
+
+  .choices {
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .choice {
+    height: 100px;
+    width: 100px;
+  }
+
+  img {
+    height: 80px;
+    width: 80px;
+  }
+
+  #msg {
+    font-size: 1.2rem;
+  }
+
+  .score-border {
+    gap: 2rem;
+    font-size: 1.2rem;
+  }
+}
